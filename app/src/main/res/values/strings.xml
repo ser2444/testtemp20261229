@@ -1,0 +1,121 @@
+<resources>
+    <string name="app_name">元气打卡手账</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">首页</string>
+    <string name="nav_checkin">打卡</string>
+    <string name="nav_record">记录</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">早上好，今天也要元气满满！</string>
+    <string name="home_greeting_afternoon">下午好，继续加油打卡吧！</string>
+    <string name="home_greeting_evening">晚上好，回顾今天的收获吧！</string>
+    <string name="home_points_label">当前总积分</string>
+    <string name="home_points_unit">分</string>
+    <string name="home_points_rule">每次打卡 +1 分</string>
+    <string name="home_streak_format">连续 %1$d 天</string>
+    <string name="home_total_days_format">累计 %1$d 天</string>
+    <string name="home_next_level_format">再攒 %1$d 分升级「%2$s」</string>
+    <string name="home_max_level">已达到最高成长等级！</string>
+    <string name="home_quote_title">今日元气语录</string>
+    <string name="home_quote_next_desc">换一句语录</string>
+    <string name="home_quick_checkin_cta">去拍照打卡</string>
+    <string name="home_today_plan_title">今日计划</string>
+    <string name="home_plan_progress_format">已完成 %1$d / %2$d</string>
+    <string name="home_manage_plans">管理计划</string>
+    <string name="home_add_plan">添加计划</string>
+    <string name="home_plan_empty_title">还没有制定今日计划</string>
+    <string name="home_plan_empty_desc">定下每天想完成的小目标，学习生活更有节奏感</string>
+    <string name="home_plan_quick_templates">选用推荐计划</string>
+    <string name="home_plan_go_checkin">打卡</string>
+    <string name="home_plan_done">已完成</string>
+    <string name="home_today_recent_title">今日已打卡</string>
+    <string name="home_see_all_records">查看全部</string>
+    <string name="home_plan_completed_snack">已完成「%1$s」，积分 +1</string>
+    <string name="home_snack_undo">撤销</string>
+    <string name="home_snack_add_photo">去补拍照片</string>
+
+    <!-- Check-in -->
+    <string name="checkin_title">拍照打卡</string>
+    <string name="checkin_subtitle">记录这一刻的努力与成长</string>
+    <string name="checkin_pick_plan_label">快速关联今日计划</string>
+    <string name="checkin_task_label">打卡事项</string>
+    <string name="checkin_task_placeholder">例如：背诵英语单词20个</string>
+    <string name="checkin_task_required">请先输入打卡事项名称</string>
+    <string name="checkin_category_label">分类标签</string>
+    <string name="checkin_photo_label">拍照留存（更有仪式感）</string>
+    <string name="checkin_photo_hint">拍下学习桌面、阅读书页或运动瞬间</string>
+    <string name="checkin_btn_camera">拍照打卡</string>
+    <string name="checkin_btn_gallery">相册选择</string>
+    <string name="checkin_btn_retake">重新拍摄</string>
+    <string name="checkin_btn_remove_photo">移除照片</string>
+    <string name="checkin_camera_denied">需要相机权限才能直接拍照，你也可以点击「相册选择」上传照片</string>
+    <string name="checkin_camera_error">暂时无法打开相机，请尝试从相册选择照片</string>
+    <string name="checkin_photo_save_error">照片保存失败，请重试</string>
+    <string name="checkin_mood_label">此刻心情</string>
+    <string name="checkin_note_label">一句话手账（可选）</string>
+    <string name="checkin_note_placeholder">写下今天的小收获或小感想...</string>
+    <string name="checkin_time_prefix">打卡时间</string>
+    <string name="checkin_submit_btn">完成打卡  +1 积分</string>
+    <string name="checkin_update_photo_btn">保存照片</string>
+    <string name="checkin_success_title">打卡成功！</string>
+    <string name="checkin_success_points">+1 积分</string>
+    <string name="checkin_success_total_format">当前总积分：%1$d 分 · 你真棒！</string>
+    <string name="checkin_success_continue">再打一次卡</string>
+    <string name="checkin_success_view_record">查看手账记录</string>
+
+    <!-- Plans -->
+    <string name="plans_title">每日计划</string>
+    <string name="plans_subtitle">给自己定下小目标，每天进步一点点</string>
+    <string name="plans_section_today">今日计划</string>
+    <string name="plans_section_other">其他计划模板</string>
+    <string name="plans_add_btn">新建计划</string>
+    <string name="plans_dialog_create_title">新建每日计划</string>
+    <string name="plans_dialog_edit_title">编辑计划</string>
+    <string name="plans_field_title">计划内容</string>
+    <string name="plans_field_title_placeholder">例如：课外阅读30分钟</string>
+    <string name="plans_field_title_required">请输入计划内容</string>
+    <string name="plans_field_category">所属分类</string>
+    <string name="plans_field_slot">建议时段</string>
+    <string name="plans_field_repeat">重复频率</string>
+    <string name="plans_field_note">备注（可选）</string>
+    <string name="plans_field_note_placeholder">例如：读完一章并写两句摘抄</string>
+    <string name="plans_templates_title">推荐好习惯计划</string>
+    <string name="plans_templates_desc">一键添加你感兴趣的日常小目标</string>
+    <string name="plans_templates_add_all">全部添加</string>
+    <string name="plans_delete_confirm_title">删除这条计划？</string>
+    <string name="plans_delete_confirm_msg">删除后不会影响你已获得的打卡记录和积分。</string>
+    <string name="plans_empty_title">还没有创建任何计划</string>
+    <string name="plans_empty_desc">点击右下角「新建计划」，或一键添加好习惯模板</string>
+
+    <!-- Records -->
+    <string name="record_title">打卡手账</string>
+    <string name="record_stat_days">累计天数</string>
+    <string name="record_stat_points">总积分</string>
+    <string name="record_stat_streak">连续打卡</string>
+    <string name="record_stat_today_rate">今日完成率</string>
+    <string name="record_filter_all">全部</string>
+    <string name="record_week_title">近 7 天打卡足迹</string>
+    <string name="record_empty_title">手账本还是空白的呢</string>
+    <string name="record_empty_desc">去完成今天的第一次打卡，留下专属成长照片吧</string>
+    <string name="record_empty_cta">立刻去打卡</string>
+    <string name="record_filter_empty">该筛选条件下暂时没有打卡记录</string>
+    <string name="record_day_count_format">%1$d 次打卡</string>
+    <string name="record_photo_desc">打卡照片</string>
+    <string name="record_photo_viewer_close">关闭</string>
+    <string name="record_edit_title">编辑打卡记录</string>
+    <string name="record_delete_title">删除这条打卡记录？</string>
+    <string name="record_delete_msg">删除后该条记录及对应照片将被移除，并同步扣减 1 积分。</string>
+    <string name="record_date_today">今天</string>
+    <string name="record_date_yesterday">昨天</string>
+
+    <!-- Common -->
+    <string name="action_save">保存</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_delete">删除</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_back">返回</string>
+    <string name="action_close">关闭</string>
+    <string name="action_add">添加</string>
+    <string name="action_confirm">确认</string>
+</resources>

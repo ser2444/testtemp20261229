@@ -1,0 +1,6 @@
+{
+  "name": "元气打卡手账",
+  "description": "面向中小学生的离线日常打卡与每日计划手账工具，支持拍照留存、积分奖励与成长记录。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
